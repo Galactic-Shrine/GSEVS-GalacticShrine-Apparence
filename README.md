@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Apparence`
 
 UI-independent theme and appearance engine for templates, palettes and rendering settings.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation

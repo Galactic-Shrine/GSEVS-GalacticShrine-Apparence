@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Apparence`
 
 Moteur de thèmes et d’apparence indépendant de l’interface, pour les modèles, palettes et réglages de rendu.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation
